@@ -1,6 +1,6 @@
 # Poke-Ecommerce-API
 
-### API de tipo e-commerce B2C donde se recopilan todos los objetos que hay en las tiendas Pokémon de la región de canto
+###### API de tipo e-commerce B2C donde se recopilan todos los objetos que hay en las tiendas Pokémon de la región de canto
 
 ## Objetivo
 Aprender sobre las API de tipo e-commerce a través de las tiendas y centros comerciales de una o más regiones en Pokémon
